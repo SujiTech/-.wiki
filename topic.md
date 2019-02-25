@@ -22,7 +22,7 @@ title: {'*': ''}
 
 ## medium.com
 ```yaml
-_:emitter: PyPI:mediumdb.harvest
+_:emitter: PyPI:mediumdb._harvest
 '*': ''
 '-': {'*': ''}
 _id: {'*': ''}
